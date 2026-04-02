@@ -1,0 +1,19 @@
+﻿data: {"response": "__STATUS__:agent", "thread_id": "t2"}
+
+data: {"response": "__STATUS__:finalize", "thread_id": "t2"}
+
+data: {"response": "Halo! Saya ZON AI, konsultan b", "thread_id": "t2"}
+
+data: {"response": "isnis digital untuk UMKM Indon", "thread_id": "t2"}
+
+data: {"response": "esia.\n\nAda yang bisa saya bant", "thread_id": "t2"}
+
+data: {"response": "u terkait pengembangan bisnis ", "thread_id": "t2"}
+
+data: {"response": "Anda hari ini? Silakan sampaik", "thread_id": "t2"}
+
+data: {"response": "an pertanyaan atau masalah yan", "thread_id": "t2"}
+
+data: {"response": "g sedang Anda hadapi.", "thread_id": "t2"}
+
+

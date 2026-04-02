@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zon AI - Processing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="animation-page-body">
+    <div class="animation-container">
+        <div class="animation-logo-wrapper">
+            <img src="logo.png" alt="Logo" class="animation-logo">
+        </div>
+        <h1 class="animation-title">ZON <span style="color: white; opacity: 0.8;">AI</span></h1>
+        <p class="animation-subtitle">Mensinkronkan <span style="color: var(--accent);">Pusat Saraf</span> Bisnis...</p>
+    </div>
+
+    <script>
+        // Redirect after extremely short delay (0.005s = 5ms)
+        setTimeout(() => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const origin = urlParams.get('origin') || 'masuk';
+            window.location.href = `dashboard.html?origin=${origin}`;
+        }, 5);
+    </script>
+</body>
+
+</html>

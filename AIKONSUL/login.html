@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - Zon AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="login-page-body">
+    <div class="login-card glass-card">
+        <img src="logo.png" alt="Logo" class="login-logo">
+
+        <div class="login-form">
+            <div class="form-group">
+                <label>Email :</label>
+                <input type="email" placeholder="contoh@bisnis.com">
+            </div>
+
+            <div class="form-group">
+                <label>Kata sandi :</label>
+                <div class="password-wrapper">
+                    <input type="password" id="passwordInput" placeholder="Minimal 8 karakter">
+                    <i class="fas fa-eye-slash" id="togglePassword"></i>
+                </div>
+            </div>
+
+            <button class="kirim-btn" onclick="handleLogin()">Masuk Sekarang</button>
+
+            <div class="login-divider">
+                <span>atau</span>
+            </div>
+
+            <a href="https://onmenu.id/admin/dashboard" target="_blank" class="onmenu-login-pill">
+                Login via OnMenu <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const togglePassword = document.querySelector('#togglePassword');
+        const password = document.querySelector('#passwordInput');
+
+        togglePassword.addEventListener('click', function (e) {
+            const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+            password.setAttribute('type', type);
+            this.classList.toggle('fa-eye');
+            this.classList.toggle('fa-eye-slash');
+        });
+
+        function handleLogin() {
+            const emailInput = document.querySelector('input[type="email"]');
+            const passwordInput = document.querySelector('#passwordInput');
+
+            if (!emailInput.value || !passwordInput.value) {
+                alert('Email dan Kata Sandi tidak boleh kosong!');
+                return;
+            }
+
+            // Enforce @gmail.com validation
+            if (!emailInput.value.toLowerCase().endsWith('@gmail.com')) {
+                alert('Email harus menggunakan @gmail.com!');
+                return;
+            }
+
+            // Save user info for dashboard display (session only)
+            sessionStorage.setItem('zon_user', emailInput.value);
+
+            // If validation passes, proceed to login animation
+            window.location.href = 'animation.html?origin=masuk';
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+﻿data: {"response": "__STATUS__:agent", "thread_id": "t99"}
+
+data: {"response": "__STATUS__:finalize", "thread_id": "t99"}
+
+data: {"response": "Tentu, berikut 3 tips praktis ", "thread_id": "t99"}
+
+data: {"response": "untuk meningkatkan omzet warun", "thread_id": "t99"}
+
+data: {"response": "g makan kecil Anda:\n\n1.  **Opt", "thread_id": "t99"}
+
+data: {"response": "imalkan Menu dan Harga:**\n    ", "thread_id": "t99"}
+
+data: {"response": "*   **Fokus pada Menu Unggulan", "thread_id": "t99"}
+
+data: {"response": ":** Identifikasi 2-3 menu yang", "thread_id": "t99"}
+
+data: {"response": " paling laris dan disukai pela", "thread_id": "t99"}
+
+data: {"response": "nggan. Pastikan kualitasnya ko", "thread_id": "t99"}
+
+data: {"response": "nsisten dan promosikan menu te", "thread_id": "t99"}
+
+data: {"response": "rsebut secara lebih gencar.\n  ", "thread_id": "t99"}
+
+data: {"response": "  *   **Analisis Harga Kompeti", "thread_id": "t99"}
+
+data: {"response": "tor:** Lakukan survei kecil ke", "thread_id": "t99"}
+
+data: {"response": " warung makan sejenis di sekit", "thread_id": "t99"}
+
+data: {"response": "ar Anda. Sesuaikan harga Anda ", "thread_id": "t99"}
+
+data: {"response": "agar tetap kompetitif namun te", "thread_id": "t99"}
+
+data: {"response": "tap memberikan margin keuntung", "thread_id": "t99"}
+
+data: {"response": "an yang sehat. Pertimbangkan u", "thread_id": "t99"}
+
+data: {"response": "ntuk menaikkan harga sedikit (", "thread_id": "t99"}
+
+data: {"response": "misalnya Rp 1.000 - Rp 2.000) ", "thread_id": "t99"}
+
+data: {"response": "untuk menu yang sangat populer", "thread_id": "t99"}
+
+data: {"response": ", karena pelanggan cenderung t", "thread_id": "t99"}
+
+data: {"response": "idak keberatan jika kualitasny", "thread_id": "t99"}
+
+data: {"response": "a terjamin.\n    *   **Buat Pak", "thread_id": "t99"}
+
+data: {"response": "et Hemat:** Tawarkan paket mak", "thread_id": "t99"}
+
+data: {"response": "an siang atau makan malam deng", "thread_id": "t99"}
+
+data: {"response": "an kombinasi menu tertentu yan", "thread_id": "t99"}
+
+data: {"response": "g lebih murah daripada membeli", "thread_id": "t99"}
+
+data: {"response": " satuan. Contoh: \"Paket Nasi A", "thread_id": "t99"}
+
+data: {"response": "yam + Es Teh hanya Rp 20.000\".", "thread_id": "t99"}
+
+data: {"response": "\n\n2.  **Manfaatkan Pemasaran D", "thread_id": "t99"}
+
+data: {"response": "igital Sederhana:**\n    *   **", "thread_id": "t99"}
+
+data: {"response": "Media Sosial:** Buat akun Inst", "thread_id": "t99"}
+
+data: {"response": "agram atau Facebook untuk waru", "thread_id": "t99"}
+
+data: {"response": "ng Anda. Posting foto-foto mak", "thread_id": "t99"}
+
+data: {"response": "anan yang menarik (gunakan pen", "thread_id": "t99"}
+
+data: {"response": "cahayaan yang baik), info prom", "thread_id": "t99"}
+
+data: {"response": "o, atau cerita singkat tentang", "thread_id": "t99"}
+
+data: {"response": " warung Anda. Gunakan hashtag ", "thread_id": "t99"}
+
+data: {"response": "lokal yang relevan (contoh: #k", "thread_id": "t99"}
+
+data: {"response": "ulinerjakarta #warungmakanenak", "thread_id": "t99"}
+
+data: {"response": ").\n    *   **Google My Busines", "thread_id": "t99"}
+
+data: {"response": "s:** Daftarkan warung Anda di ", "thread_id": "t99"}
+
+data: {"response": "Google My Business. Ini akan m", "thread_id": "t99"}
+
+data: {"response": "embantu pelanggan menemukan lo", "thread_id": "t99"}
+
+data: {"response": "kasi Anda di Google Maps dan m", "thread_id": "t99"}
+
+data: {"response": "elihat jam buka, nomor telepon", "thread_id": "t99"}
+
+data: {"response": ", serta ulasan. Minta pelangga", "thread_id": "t99"}
+
+data: {"response": "n untuk memberikan ulasan posi", "thread_id": "t99"}
+
+data: {"response": "tif.\n    *   **Promosi Lokal:*", "thread_id": "t99"}
+
+data: {"response": "* Jika memungkinkan, kerja sam", "thread_id": "t99"}
+
+data: {"response": "a dengan komunitas lokal atau ", "thread_id": "t99"}
+
+data: {"response": "kantor di sekitar untuk menawa", "thread_id": "t99"}
+
+data: {"response": "rkan diskon khusus atau layana", "thread_id": "t99"}
+
+data: {"response": "n pesan antar untuk pesanan da", "thread_id": "t99"}
+
+data: {"response": "lam jumlah besar.\n\n3.  **Tingk", "thread_id": "t99"}
+
+data: {"response": "atkan Layanan Pelanggan dan Pr", "thread_id": "t99"}
+
+data: {"response": "ogram Loyalitas:**\n    *   **P", "thread_id": "t99"}
+
+data: {"response": "elayanan Ramah dan Cepat:** Pa", "thread_id": "t99"}
+
+data: {"response": "stikan staf Anda memberikan pe", "thread_id": "t99"}
+
+data: {"response": "layanan yang ramah, responsif,", "thread_id": "t99"}
+
+data: {"response": " dan cepat. Pengalaman positif", "thread_id": "t99"}
+
+data: {"response": " pelanggan adalah kunci untuk ", "thread_id": "t99"}
+
+data: {"response": "mereka kembali lagi.\n    *   *", "thread_id": "t99"}
+
+data: {"response": "*Program Loyalitas Sederhana:*", "thread_id": "t99"}
+
+data: {"response": "* Buat kartu stempel atau prog", "thread_id": "t99"}
+
+data: {"response": "ram poin sederhana. Contoh: \"B", "thread_id": "t99"}
+
+data: {"response": "eli 10 porsi, gratis 1 porsi\" ", "thread_id": "t99"}
+
+data: {"response": "atau \"Setiap pembelian di atas", "thread_id": "t99"}
+
+data: {"response": " Rp 50.000 dapat 1 stempel, ku", "thread_id": "t99"}
+
+data: {"response": "mpulkan 5 stempel untuk diskon", "thread_id": "t99"}
+
+data: {"response": " 10%\". Ini mendorong pelanggan", "thread_id": "t99"}
+
+data: {"response": " untuk datang kembali secara r", "thread_id": "t99"}
+
+data: {"response": "eguler.\n    *   **Minta Umpan ", "thread_id": "t99"}
+
+data: {"response": "Balik:** Sediakan kotak saran ", "thread_id": "t99"}
+
+data: {"response": "atau tanyakan langsung kepada ", "thread_id": "t99"}
+
+data: {"response": "pelanggan tentang pengalaman m", "thread_id": "t99"}
+
+data: {"response": "ereka. Gunakan masukan ini unt", "thread_id": "t99"}
+
+data: {"response": "uk terus meningkatkan kualitas", "thread_id": "t99"}
+
+data: {"response": " makanan dan layanan Anda.", "thread_id": "t99"}
+
+

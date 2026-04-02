@@ -1,0 +1,272 @@
+/* --- PROMPT GOD-TIER V8 (FINAL REFINEMENT) --- */
+
+:root {
+    --brand-blue: #4A6FFF;
+    --brand-violet: #8A2BE2;
+    --prompt-bg: #ffffff;
+    --prompt-border: rgba(74, 111, 255, 0.1);
+    --prompt-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    --prompt-shadow-focus: 0 15px 50px rgba(74, 111, 255, 0.15);
+}
+
+/* Container utama - Memastikan terpusat di area konten dan tidak menabrak sidebar */
+.prompt-area-locked {
+    position: fixed;
+    bottom: 0;
+    left: 280px; /* Lebar default sidebar */
+    right: 0;
+    padding: 10px 5% 20px; /* Dikurangi agar tidak terlalu tinggi */
+    background: linear-gradient(to top, #f8f9ff 20%, transparent);
+    display: flex;
+    flex-direction: column; /* Stack preview on top of prompt */
+    align-items: center;
+    z-index: 900; /* Lebih rendah dari sidebar/popup */
+    transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+}
+
+/* Saat sidebar collapse, geser container */
+.dash-sidebar.collapsed ~ .dash-content-area .prompt-area-locked {
+    left: 80px;
+}
+
+/* Floating Bubble - Lebih kompak dan menyatu */
+.prompt-container-floating {
+    width: 100%;
+    max-width: 720px; /* Sedikit lebih kecil agar fokus */
+    background: #E8EAFF; /* Light Lavender tint from photo */
+    border-radius: 32px; /* More rounded */
+    padding: 12px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 
+        0 20px 50px rgba(74, 111, 255, 0.15),
+        inset 0 0 20px rgba(255, 255, 255, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Jarak antar elemen lebih rapat */
+    pointer-events: auto;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.prompt-container-floating:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 50px rgba(138, 43, 226, 0.25); /* Blue Violet Glow */
+    border-color: rgba(138, 43, 226, 0.4);
+}
+
+/* Input Row */
+.prompt-box-redesign {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+/* Tombol Plus (Compact) */
+.btn-prompt-add {
+    background: #4A6FFF; /* Solid Blue */
+    color: white;
+    border: none;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-prompt-add:hover {
+    transform: rotate(90deg) scale(1.1);
+    box-shadow: 0 5px 15px rgba(74, 111, 255, 0.3);
+}
+
+.btn-prompt-add i {
+    width: 20px !important;
+    height: 20px !important;
+}
+
+/* Textarea - Ramping & Tanpa Border Tambahan */
+.prompt-input-redesign {
+    flex-grow: 1;
+    border: none;
+    background: transparent;
+    font-size: 15px;
+    color: #2d3748;
+    padding: 8px 4px;
+    outline: none;
+    resize: none;
+    font-family: 'Inter', sans-serif;
+    max-height: 120px;
+    line-height: 1.5;
+}
+
+.prompt-input-redesign::placeholder {
+    color: #a0aec0;
+}
+
+/* Tombol Send (Gradient Sesuai Website) */
+.btn-prompt-send {
+    background: white;
+    color: #4A6FFF;
+    border: none;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%; /* Pure Circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-prompt-send:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0 12px 20px rgba(74, 111, 255, 0.4);
+}
+
+/* Footer Section: Pills */
+.prompt-footer-pills {
+    display: flex;
+    gap: 8px;
+    padding: 2px 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.prompt-pill {
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 5px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #475569; /* Warna teks netral agar kontras */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.prompt-pill:hover {
+    background: #e2e8f0;
+    color: var(--brand-blue);
+    transform: translateY(-1px);
+}
+
+/* Khusus untuk status aktif di pill */
+.prompt-pill.active {
+    background: #e0e7ff;
+    border-color: #c7d2fe;
+    color: var(--brand-blue);
+}
+
+.prompt-pill i {
+    font-size: 14px;
+    stroke-width: 2px;
+}
+
+/* Info Text di paling bawah */
+.prompt-footer-text {
+    font-size: 13px;
+    color: #4A6FFF; /* Blue from photo */
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    opacity: 0.9;
+}
+
+/* Attachment Preview Area */
+.attachment-preview-area {
+    width: 100%;
+    max-width: 720px;
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    background: #f8faff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-start;
+    transition: all 0.3s ease;
+    pointer-events: auto; /* Allow clicks inside */
+}
+
+/* Individual File Pill */
+.file-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #e0e7ff;
+    color: var(--brand-blue);
+    padding: 6px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 180px;
+    border: 1px solid #c7d2fe;
+}
+
+.file-pill .lucide {
+    width: 14px;
+    height: 14px;
+    stroke-width: 2px;
+}
+
+.file-pill-name {
+    flex-grow: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file-pill-remove {
+    background: none;
+    border: none;
+    color: var(--brand-blue);
+    cursor: pointer;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+}
+
+.file-pill-remove:hover {
+    transform: scale(1.2);
+    color: #ef4444;
+}
+
+.file-pill-remove .lucide {
+    width: 14px;
+    height: 14px;
+    stroke-width: 2px;
+}
+
+/* Responsif Mobile */
+@media (max-width: 768px) {
+    .prompt-area-locked {
+        left: 0;
+        padding: 10px 15px 20px;
+    }
+    
+    .prompt-container-floating {
+        border-radius: 20px;
+        padding: 8px 10px;
+    }
+    
+    .prompt-pill {
+        font-size: 11px;
+        padding: 4px 10px;
+    }
+}

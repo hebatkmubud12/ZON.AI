@@ -1,0 +1,10 @@
+﻿CHUNK: __STATUS__:check
+CHUNK: Pertanyaan 'Halo' **tidak spesifik** untuk UMKM. Ini adalah sapaan umum yang tidak memberikan konteks atau informasi mengenai kebutuhan atau tujuan pengguna terkait UMKM. Oleh karena itu, pertanyaan ini terlalu umum dan tidak jelas untuk diproses secara spesifik dalam konteks UMKM.
+
+Pertanyaan spesifik yang harus ditanyakan balik ke user adalah:
+
+'Halo! Untuk dapat membantu Anda lebih baik dalam konteks UMKM, mohon berikan informasi lebih lanjut mengenai:
+1. Apa yang ingin Anda tanyakan atau diskusikan?
+2. Apakah ini terkait dengan pengembangan bisnis, pemasaran, keuangan, operasional, atau aspek lain dari UMKM Anda?
+3. Jika memungkinkan, ceritakan sedikit tentang jenis UMKM Anda.'
+[CACHE WARNING] add_cache error: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
